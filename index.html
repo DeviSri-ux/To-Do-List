@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📚 Smart Study Planner</h1>
+
+    <input type="text" id="taskInput" placeholder="Enter Study Task">
+
+    <select id="priority">
+        <option value="High">High Priority</option>
+        <option value="Medium">Medium Priority</option>
+        <option value="Low">Low Priority</option>
+    </select>
+
+    <button onclick="addTask()">Add Task</button>
+
+    <div class="stats">
+        <p>Total: <span id="total">0</span></p>
+        <p>Completed: <span id="completed">0</span></p>
+        <p>Pending: <span id="pending">0</span></p>
+    </div>
+
+    <div class="filters">
+        <button onclick="showTasks('all')">All</button>
+        <button onclick="showTasks('active')">Active</button>
+        <button onclick="showTasks('completed')">Completed</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
